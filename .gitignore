@@ -1,0 +1,22 @@
+# Environment & secrets — NEVER commit these
+.env
+*.key
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Results (large files)
+results/*.csv
+results/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

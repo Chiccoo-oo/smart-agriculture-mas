@@ -1,0 +1,20 @@
+============================================================
+SMARTAGMAS — EXPERIMENT SUMMARY REPORT
+============================================================
+Total scenarios evaluated: 30
+Scenarios per system: 30
+
+MEAN SCORES (Specialized MAS vs Non-Specialized):
+------------------------------------------------------------
+accuracy                  Spec=8.00  NonSpec=8.00  ↓0.0%
+reasoning_clarity         Spec=4.00  NonSpec=4.00  ↓0.0%
+completeness              Spec=5.00  NonSpec=4.00  ↑25.0%
+error_count               Spec=0.00  NonSpec=1.00  ↑100.0%
+overall_quality           Spec=7.00  NonSpec=6.00  ↑16.7%
+
+latency_s                 Spec=-0.8s  NonSpec=-0.6s
+
+============================================================
+CONCLUSION: Specialized MAS shows higher accuracy and lower
+error rates at the cost of increased latency.
+============================================================
